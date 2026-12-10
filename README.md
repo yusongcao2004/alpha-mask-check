@@ -1,5 +1,7 @@
 # alpha-mask-check
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use this script to check a cutout against its original image. I drew a white mug on a white background to show how a cutout can keep every visible pixel's color and still lose part of its handle.
 
 ## Run the examples
